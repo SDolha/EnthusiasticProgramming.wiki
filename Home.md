@@ -1,4 +1,5 @@
-# Bun venit la Wiki!
+Bun venit la Wiki!
 
 Aici găsiți:
+
 * [[Întrebări și răspunsuri|Intrebari]]
