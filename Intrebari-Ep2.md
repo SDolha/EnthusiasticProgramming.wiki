@@ -1,4 +1,4 @@
-# Întrebări / Ep. 2: Spinner - triunghiul cu rotație
+# Spinner - triunghiul cu rotație
 
 1. De ce nu au funcționat CenterX și CenterY aplicate elementului RotateTransform?
 
