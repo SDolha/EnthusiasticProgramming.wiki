@@ -1,4 +1,4 @@
-# Întrebări / Ep. 1: Salut
+# Salut
 
 1. De ce comitul din videoclip are alt ID vs. cel de pe GitHub?
 
