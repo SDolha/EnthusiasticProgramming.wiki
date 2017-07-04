@@ -21,3 +21,7 @@
 6. **De ce sacadează rotația?**
 
    De fapt, nu sacadează - luați codul, build-uiți-l, rulați-l și vedeți. Doar că am înregistrat 4K (deși apoi am convertit la Full HD), iar scrierea frame-urilor durează mult așa, chiar și pe SSD.
+
+7. **Trebuie să știm geometrie ca să putem programa?**
+
+   Doar dacă desenăm și animăm forme geometrice pe ecran.
