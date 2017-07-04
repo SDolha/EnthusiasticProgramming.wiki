@@ -4,7 +4,7 @@
 
 2. **De ce n-am avut pe toată durata înregistrării conexiune Internet?**
 
-   (Bună observație.) Pentru că am înregistrat în dormitor, unde ruterul necesita, se pare, un restart.
+   (Bună observație.) Pentru că am înregistrat în dormitor, unde ruterul necesita, se pare, un restart. :-)
 
 3. **De ce n-am înregistrat și partea în care am comis codul?**
 
