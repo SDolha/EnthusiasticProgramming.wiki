@@ -1,6 +1,6 @@
-1. **De ce nu au funcționat CenterX și CenterY aplicate elementului RotateTransform?**
+1. **De ce nu au funcționat _CenterX_ și _CenterY_ aplicate elementului _RotateTransform_?**
 
-   De fapt au funcționat, doar că acele proprietăți folosesc valori absolute pentru centrul de rotație, iar eu am setat 0.5,0.66, adică nici un punct distanță de origine. Iar RenderTransformOrigin lucrează cu valori relative, 0.5 indicând centrul.
+   De fapt au funcționat, doar că acele proprietăți folosesc valori absolute pentru centrul de rotație, iar eu am setat _0.5,0.66_, adică nici un punct distanță de origine. Iar _RenderTransformOrigin_ lucrează cu valori relative, _0.5_ indicând centrul.
 
 2. **De ce n-am avut pe toată durata înregistrării conexiune Internet?**
 
