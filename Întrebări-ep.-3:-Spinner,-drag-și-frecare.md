@@ -4,4 +4,4 @@
 
 2. **Trebuie să știm fizică pentru a scrie programe?**
 
-   Nu. Doar dacă vrem să scriem programe care simulează lumea fizică.
+   Nu. Doar dacă vrem să scriem programe care simulează lumea fizică. :-)
