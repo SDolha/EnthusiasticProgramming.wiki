@@ -1,2 +1,2 @@
-* [[Ep. 1: Salut|Intrebari-Ep1]]
-* [[Ep. 2: Spinner - triunghiul cu rotație|Intrebari-Ep2]]
+* [[Întrebări ep. 1: Salut]]
+* [[Întrebări ep. 2: Spinner, triunghiul cu rotație]]
