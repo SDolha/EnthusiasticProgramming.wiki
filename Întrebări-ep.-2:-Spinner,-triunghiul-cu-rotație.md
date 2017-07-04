@@ -13,3 +13,7 @@
 4. **De ce n-am fost mai atent la alegerea centrului de rotație al triunghiului?**
 
    Mi s-a părut puțin important în acest moment, scopul nostru fiind altul, nu realizarea jocului perfect.
+
+5. **De ce sacadează rotația?**
+
+   De fapt, nu sacadează - luați codul, build-uiți-l, rulați-l și vedeți. Doar că am înregistrat 4K (deși apoi am convertit la Full HD), iar scrierea frame-urilor durează mult așa, chiar și pe SSD.
