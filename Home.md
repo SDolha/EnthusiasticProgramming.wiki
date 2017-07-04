@@ -1,1 +1,1 @@
-* [[Întrebări și răspunsuri|Intrebari]]
+* [[Întrebări și răspunsuri]]
