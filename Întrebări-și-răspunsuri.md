@@ -2,4 +2,3 @@
 * [[Întrebări ep. 2: Spinner, triunghiul cu rotație]]
 * [[Întrebări ep. 3: Spinner, drag și frecare]]
 * [[Întrebări ep. 5: Mașini]]
-* [[Întrebări ep. 6: Mașini, obiectual]]
